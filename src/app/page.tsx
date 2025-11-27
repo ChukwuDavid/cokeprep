@@ -25,7 +25,7 @@ type CategoryType =
   | "Verbal"
   | "Logic"
   | "Management"
-  | "Game";
+  | "Brain Teasers/Game";
 type ModuleId = "mod1" | "mod2" | "mod3";
 
 interface Question {
@@ -165,7 +165,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s1-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Pattern: 100, 90, 95, 85, 90, ...?",
       options: ["80", "85", "75", "100"],
       correct: 0,
@@ -263,7 +263,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s2-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question:
         "If 3 robots build 3 cars in 3 days. How long for 1 robot to build 1 car?",
       options: ["1 day", "3 days", "9 days", "6 days"],
@@ -369,7 +369,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s3-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Complete: Jan, Mar, May, July, ...?",
       options: ["Aug", "Sep", "Oct", "Nov"],
       correct: 1,
@@ -485,7 +485,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s4-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "A is father of B. B is mother of C. A is C's...?",
       options: ["Father", "Grandfather", "Uncle", "Brother"],
       correct: 1,
@@ -600,7 +600,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s5-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Binary 101 equals decimal:",
       options: ["3", "5", "2", "4"],
       correct: 1,
@@ -715,7 +715,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s6-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Logo Color Psychology: Red usually implies:",
       options: ["Calm", "Trust", "Excitement/Urgency", "Nature"],
       correct: 2,
@@ -816,7 +816,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s7-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Compounding: 10% interest on $100 for 2 years?",
       options: ["$120", "$121", "$110", "$115"],
       correct: 1,
@@ -932,7 +932,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s8-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Trust Equation: (Credibility + Reliability + Intimacy) / ?",
       options: ["Self-Orientation", "Profit", "Time", "Speed"],
       correct: 0,
@@ -1048,7 +1048,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s9-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Which comes first? Prototype, Ideation, Launch, Scale.",
       options: ["Ideation", "Prototype", "Launch", "Scale"],
       correct: 0,
@@ -1162,7 +1162,7 @@ const MODULE1_CONTENT: Record<number, Question[]> = {
     },
     {
       id: "s10-10",
-      category: "Game",
+      category: "Brain Teasers/Game",
       question: "Prisoner's Dilemma: If both confess...",
       options: [
         "Both go free",
